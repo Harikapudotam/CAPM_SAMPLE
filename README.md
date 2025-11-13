@@ -255,3 +255,4 @@ This will prevent registration of the ReadEntity tool for all entities and servi
 
 - For local development and testing, see [LOCAL_RUN.md](./docs/LOCAL_RUN.md)
 - For deployment to SAP BTP, see [DEPLOYMENT.md](./docs/DEPLOYMENT.md)
+# CAPM_SAMPLE
